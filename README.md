@@ -1,6 +1,6 @@
-# NEXUS Calculator
+# rpy-labs-Calculator
 
-NEXUS Calculator adalah aplikasi kalkulator desktop berbasis Python dengan antarmuka futuristik. Proyek ini dibuat sebagai sarana belajar dan eksplorasi pengembangan aplikasi desktop menggunakan Python dan Tkinter.
+rpy-labs-Calculator adalah aplikasi kalkulator desktop berbasis Python dengan antarmuka futuristik. Proyek ini dibuat sebagai sarana belajar dan eksplorasi pengembangan aplikasi desktop menggunakan Python dan Tkinter.
 
 Aplikasi menyediakan kalkulasi aritmatika, beberapa fungsi matematika ilmiah, mode desimal dan pecahan, riwayat perhitungan, dukungan keyboard, serta animasi partikel pada latar belakang.
 
@@ -64,7 +64,7 @@ Atau unduh repository sebagai ZIP melalui tombol **Code → Download ZIP** di Gi
 ### 3. Masuk ke folder proyek
 
 ```bash
-cd NEXUS-Calculator
+cd rpy-labs-Calculator
 ```
 
 ### 4. Jalankan aplikasi
@@ -121,7 +121,7 @@ Catatan: tombol persen mengubah angka terakhir menjadi pembagian 100. Contohnya,
 ## Struktur Folder
 
 ```text
-NEXUS-Calculator/
+rpy-labs-Calculator/
 ├── kalkulator.py
 ├── README.md
 ├── LICENSE
